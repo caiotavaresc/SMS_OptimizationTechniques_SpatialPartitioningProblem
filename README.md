@@ -1,0 +1,2 @@
+# SMS_OptimizationTechniques_SpatialPartitioningProblem
+Code and Supplementary Materials
