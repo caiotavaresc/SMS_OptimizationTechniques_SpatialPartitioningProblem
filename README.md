@@ -47,7 +47,6 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 | `decision` | `Included` or `Excluded`. |
 | `stage` | Stage in which the record was excluded: `Duplicate removal`, `Eligibility criteria` or `Full-text reading`. |
 | `reason` | Criteria not met, separated by `;` (see `protocol/protocol.md`). |
-| `bibkey` | Key of the included study in the article's bibliography. |
 
 ## Experiments
 
