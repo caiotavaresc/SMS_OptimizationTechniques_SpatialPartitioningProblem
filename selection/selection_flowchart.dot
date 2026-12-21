@@ -1,33 +1,15 @@
 digraph G {
-  graph [rankdir=TB, nodesep=0.35, ranksep=0.45, fontname="Helvetica"];
+  graph [rankdir=TB, nodesep=0.4, ranksep=0.45, fontname="Helvetica"];
   node  [shape=box, style=rounded, fontname="Helvetica", fontsize=10];
   edge  [color=gray30, arrowsize=0.7];
-
-  subgraph cluster_2024 { label="Original search\n(June-July 2024)"; fontname="Helvetica-Bold"; fontsize=12; style=rounded; color=gray60;
-    id_2024  [label="Records identified (n = 335)\lScopus: 69\lACM: 52\lIEEE: 14\lCapes: 200\l"];
-    sc_2024  [label="Records screened\l(n = 319)\l"];
-    ft_2024  [label="Full texts assessed for scope\l(n = 55)\l"];
-    in_2024  [label="Studies included (n = 38)\lScopus: 30\lACM: 4\lIEEE: 1\lCapes: 3\l", style="rounded,filled", fillcolor="#e8f0fb"];
-    du_2024  [label="Duplicates removed\l(n = 16)\l", fillcolor="#f4f4f2", style="rounded,filled"];
-    ex_2024  [label="Excluded by eligibility criteria (n = 264)\lcriteria are not exclusive:\li1 (not peer-reviewed / before 2018): 1\li2 (not focused on spatial partitioning): 245\li3 (no empirical evaluation): 225\le1 (grey literature / unavailable): 3\le2 (outside computing or mathematics): 138\le3 (insufficient technical detail): 2\le4 (superseded version): 3\l", fillcolor="#f4f4f2", style="rounded,filled"];
-    ef_2024  [label="Excluded after full-text reading\l(n = 17): i2 (not focused on spatial partitioning)\l", fillcolor="#f4f4f2", style="rounded,filled"];
-    id_2024 -> sc_2024 -> ft_2024 -> in_2024;
-    id_2024 -> du_2024; sc_2024 -> ex_2024; ft_2024 -> ef_2024;
-    {rank=same; sc_2024; du_2024;} {rank=same; ft_2024; ex_2024;} {rank=same; in_2024; ef_2024;}
-  }
-
-  subgraph cluster_2026 { label="Search update\n(August 2026)"; fontname="Helvetica-Bold"; fontsize=12; style=rounded; color=gray60;
-    id_2026  [label="Records identified (n = 151)\lScopus: 30\lACM: 33\lIEEE: 6\lCapes: 82\l"];
-    sc_2026  [label="Records screened\l(n = 131)\l"];
-    ft_2026  [label="Full texts assessed for scope\l(n = 19)\l"];
-    in_2026  [label="Studies included (n = 16)\lScopus: 9\lACM: 2\lIEEE: 0\lCapes: 5\l", style="rounded,filled", fillcolor="#e8f0fb"];
-    du_2026  [label="Duplicates removed\l(n = 20)\l", fillcolor="#f4f4f2", style="rounded,filled"];
-    ex_2026  [label="Excluded by eligibility criteria (n = 112)\lcriteria are not exclusive:\li2 (not focused on spatial partitioning): 110\li3 (no empirical evaluation): 99\le2 (outside computing or mathematics): 61\le3 (insufficient technical detail): 2\le4 (superseded version): 1\l", fillcolor="#f4f4f2", style="rounded,filled"];
-    ef_2026  [label="Excluded after full-text reading\l(n = 3): i2 (not focused on spatial partitioning)\l", fillcolor="#f4f4f2", style="rounded,filled"];
-    id_2026 -> sc_2026 -> ft_2026 -> in_2026;
-    id_2026 -> du_2026; sc_2026 -> ex_2026; ft_2026 -> ef_2026;
-    {rank=same; sc_2026; du_2026;} {rank=same; ft_2026; ex_2026;} {rank=same; in_2026; ef_2026;}
-  }
-  total [label="Primary studies included in the mapping\n(n = 54)", style="rounded,filled", fillcolor="#cfe0f6", fontname="Helvetica-Bold"];
-  in_2024 -> total; in_2026 -> total;
+  id [label="Records identified (n = 486)\lElsevier Scopus: 99\lACM Digital Library: 85\lIEEE Xplore: 20\lCapes Periodicals Portal: 282\l\lSearch date:\lJune-July 2024: 335\lAugust 2026 (update): 151\l"];
+  sc [label="Records screened (title and abstract)\l(n = 450)\l"];
+  ft [label="Full texts assessed\l(n = 74)\l"];
+  in [label="Primary studies included in the mapping (n = 54)\lElsevier Scopus: 39\lACM Digital Library: 6\lIEEE Xplore: 1\lCapes Periodicals Portal: 8\l", style="rounded,filled", fillcolor="#cfe0f6", fontname="Helvetica-Bold"];
+  du [label="Duplicates removed\l(n = 36)\l", style="rounded,filled", fillcolor="#f4f4f2"];
+  ex [label="Excluded by eligibility criteria (n = 376)\lcriteria are not exclusive:\li1 (not peer-reviewed / before 2018): 1\li2 (not focused on spatial partitioning): 355\li3 (no empirical evaluation): 324\le1 (grey literature / unavailable): 3\le2 (outside computing or mathematics): 199\le3 (insufficient technical detail): 4\le4 (superseded version): 4\l", style="rounded,filled", fillcolor="#f4f4f2"];
+  ef [label="Excluded after full-text reading (n = 20)\li2 (not focused on spatial partitioning): 20\l", style="rounded,filled", fillcolor="#f4f4f2"];
+  id -> sc -> ft -> in;
+  id -> du; sc -> ex; ft -> ef;
+  {rank=same; sc; du;} {rank=same; ft; ex;} {rank=same; in; ef;}
 }

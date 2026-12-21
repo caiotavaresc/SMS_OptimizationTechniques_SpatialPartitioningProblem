@@ -8,7 +8,7 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 |---|---|---|
 | `protocol/` | `protocol.md` | Research questions, search strings and dates, inclusion and exclusion criteria, quality assessment rubric and data extraction fields. |
 | `selection/` | `selection_records.csv` | Every record returned by the searches (486), with repository, round (2024 or 2026), decision, selection stage and criteria that led to its exclusion. |
-| `selection/` | `selection_flowchart.pdf` / `.png` | Study selection flow diagram, by round, stage and criterion. |
+| `selection/` | `selection_flowchart.pdf` / `.png` | Study selection flow diagram (single flow for the original search and its update, which applied the same criteria), by stage and criterion. |
 | `selection/` | `make_flowchart.py` | Regenerates the flow diagram from `selection_records.csv` (requires Graphviz). |
 | `quality_assessment/` | `quality_assessment_scores.csv` | Ratings of the 54 included studies on criteria QA1–QA6, total score and the justification of every rating below 1. |
 | `data_extraction/` | `data_extraction.csv` | Data extracted from the 54 included studies (search round, venue and venue field, countries, technique, instance size, approach type, approximation gap, objectives, metrics, application area, QA score). |
@@ -26,7 +26,7 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 | Duplicates removed | 16 | 20 | 36 |
 | Records screened | 319 | 131 | 450 |
 | Excluded by eligibility criteria | 264 | 112 | 376 |
-| Full texts assessed for scope | 55 | 19 | 74 |
+| Full texts assessed | 55 | 19 | 74 |
 | Excluded after full-text reading | 17 | 3 | 20 |
 | **Studies included** | **38** | **16** | **54** |
 
@@ -40,12 +40,12 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 
 | Column | Description |
 |---|---|
-| `round` | `2024` (original search) or `2026` (update). |
+| `round` | `2024` (original search) or `2026` (update); both rounds applied the same protocol and criteria. |
 | `repository` | Scopus, ACM, IEEE or Capes (Capes Periodicals Portal). |
 | `record_id` | Position of the record in the repository results. |
 | `reference` | Bibliographic reference (2024) or title and DOI (2026). |
 | `decision` | `Included` or `Excluded`. |
-| `stage` | Stage in which the record was excluded: `Duplicate removal`, `Eligibility criteria` or `Full-text reading (scope)`. |
+| `stage` | Stage in which the record was excluded: `Duplicate removal`, `Eligibility criteria` or `Full-text reading`. |
 | `reason` | Criteria not met, separated by `;` (see `protocol/protocol.md`). |
 | `bibkey` | Key of the included study in the article's bibliography. |
 
