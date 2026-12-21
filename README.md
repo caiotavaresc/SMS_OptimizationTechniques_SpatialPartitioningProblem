@@ -6,7 +6,7 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 
 | Folder | File | Description |
 |---|---|---|
-| `protocol/` | `protocol.md` | Research questions, search strings and dates, inclusion and exclusion criteria (with the correspondence to the criteria recorded in 2024), quality assessment rubric and data extraction fields. |
+| `protocol/` | `protocol.md` | Research questions, search strings and dates, inclusion and exclusion criteria, quality assessment rubric and data extraction fields. |
 | `selection/` | `selection_records.csv` | Every record returned by the searches (486), with repository, round (2024 or 2026), decision, selection stage and criteria that led to its exclusion. |
 | `selection/` | `selection_flowchart.pdf` / `.png` | Study selection flow diagram, by round, stage and criterion. |
 | `selection/` | `make_flowchart.py` | Regenerates the flow diagram from `selection_records.csv` (requires Graphviz). |

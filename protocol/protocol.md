@@ -36,31 +36,16 @@ Selection was performed by two researchers in three stages: (i) title and abstra
 
 - **i1.** Peer-reviewed primary studies published from 2018 onwards.
 - **i2.** Studies whose primary research objective is the development or application of spatial partitioning methods.
-- **i3.** Studies that present an empirical evaluation of the proposed approach, with or without comparisons against external baselines.
+- **i3.** Studies that present an empirical evaluation of the proposed approach, with or without external baselines.
 
 ### Exclusion criteria
 
-- **e1.** Grey literature, non-peer-reviewed materials (e.g., preprints, technical reports and extended abstracts), or articles unavailable in the selected databases.
+- **e1.** Grey literature, non-peer-reviewed materials (e.g., preprints, technical reports and extended abstracts), or articles unavailable in the selected scientific databases.
 - **e2.** Studies applied to domains outside computer science or mathematics that lack clear methodological contributions to the computing field.
-- **e3.** Studies lacking sufficient technical detail on how the method was performed.
-- **e4.** Previous or preliminary versions of a study superseded by a more complete version by the same authors.
+- **e3.** Studies lacking sufficient technical details regarding how the method was performed, hindering reproducibility.
+- **e4.** Previous or preliminary versions of a study (e.g., a conference paper superseded by an extended journal version by the same authors), in which case only the most complete and recent version was retained.
 
 Short peer-reviewed papers (e.g., four-page workshop or poster papers) were included when they describe their method and report an empirical evaluation. Extended abstracts lacking these elements were excluded by e1.
-
-### Correspondence with the criteria recorded in 2024
-
-The original search (2024) was conducted as part of a master's dissertation, whose screening forms used a different numbering of the same criteria. The table below maps that numbering to the one above; `selection/selection_records.csv` uses the numbering of this protocol for both rounds.
-
-| 2024 criterion (dissertation) | Criterion in this protocol |
-|---|---|
-| i1. Fully available in scientific databases | e1 (unavailable) |
-| i2. Peer-reviewed and published after 2018 | i1 |
-| i3. Empirical evaluation of the proposed approach | i3 |
-| i4. Uses spatial partitioning as the goal or as an intermediate step | i2 |
-| e1. Main area is not computing or mathematics | e2 |
-| e2. Vague description of the technique | e3 |
-| e3. A more recent version of the work exists | e4 |
-| Scoring criterion (a), applied as exclusion after full-text reading: focus on partitioning *n* units into *k* disjoint, contiguous regions | i2 |
 
 ## 5. Quality assessment
 
@@ -82,7 +67,7 @@ For each included study, the following data were extracted (see `data_extraction
 - technique (RQ1);
 - largest instance solved, in number of units *n* and regions *k* (RQ2);
 - approach type: exact, exact without contiguity, hybrid or heuristic (RQ3);
-- worst-case gap to the optimum, when reported (RQ4);
+- worst empirical gap to the optimum reported by the study, when available (an empirical observation, not an approximation guarantee) (RQ4);
 - single- or multi-objective formulation (RQ5);
 - metrics optimized in the objective functions (RQ6);
 - application area.
