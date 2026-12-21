@@ -16,6 +16,7 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 | `bibliometrics/` | `bibliometrics.py` | Regenerates the figures from `data_extraction.csv`. |
 | `experiments/` | `stats_amts_vs_ga.py` | Statistical comparison between AMTS and GA reported in Section 6 (reads the experiments database in read-only mode). |
 | `experiments/` | `stats_amts_vs_ga.csv`, `stats_amts_vs_ga_table.tex` | Outputs of the script above. |
+| `experiments/` | `budget_matched_amts_vs_ga.py`, `budget_matched_amts_vs_ga.csv` | Budget-matched sensitivity check of the bi-objective rHV comparison (GA runs that used the full 8-hour budget in SP and MG; AMTS runs that ended within the longest GA run in AM and RN). |
 
 ## Study selection in numbers
 
@@ -50,9 +51,14 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 
 ## Experiments
 
-The experiments of Section 6 were run with the SAD-REG system, whose source code is available at <https://github.com/caiotavaresc/SAD_REG>. The SQLite database with all executions (parameters, Pareto sets, logs and evaluation metrics), about 49 GB, is available on Zenodo: <https://doi.org/10.5281/zenodo.21330030>. `experiments/stats_amts_vs_ga.py` reproduces the statistical analysis from that database:
+The experiments of Section 6 were run with the SAD-REG system, whose source code is available at <https://github.com/caiotavaresc/SAD_REG>. The SQLite database with all executions (parameters, Pareto sets, logs and evaluation metrics), about 49 GB, is available on Zenodo: <https://doi.org/10.5281/zenodo.21330030>. **Benchmark instances.** The municipal adjacency graphs, populations and health-workforce attributes of all 27 Brazilian states, including the seven instances used in the paper (RR, AP, AC, AM, RN, SP, MG), are in the `data/` folder of the SAD-REG repository, with the current health-region assignment of each municipality (`data/rl_municip_regsaud.csv`).
+
+**Time budget.** All techniques had the same maximum time budget: 4 hours (14,400 s) for the single-objective problems and 8 hours (28,800 s) for the bi-objective problem. Each heuristic configuration was run once (single seed).
+
+`experiments/stats_amts_vs_ga.py` reproduces the statistical analysis from that database:
 
 ```bash
 pip install numpy scipy
 python experiments/stats_amts_vs_ga.py --db path/to/sad_reg.db
+python experiments/budget_matched_amts_vs_ga.py --db path/to/sad_reg.db
 ```
