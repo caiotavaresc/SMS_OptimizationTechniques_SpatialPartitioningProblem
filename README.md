@@ -8,7 +8,7 @@ Supplementary material for the article *A Systematic Mapping Study of Optimizati
 |---|---|---|
 | `protocol/` | `protocol.md` | Research questions, search strings and dates, inclusion and exclusion criteria, quality assessment rubric and data extraction fields. |
 | `selection/` | `selection_records.csv` | Every record returned by the searches (486), with repository, round (2024 or 2026), decision, selection stage and criteria that led to its exclusion. |
-| `selection/` | `selection_flowchart.pdf` / `.png` | Study selection flow diagram (single flow for the original search and its update, which applied the same criteria), by stage and criterion. |
+| `selection/` | `selection_flowchart.pdf` / `.png` | Study selection flow diagram, with the original search and its update side by side (both applied the same criteria), by stage and criterion. |
 | `selection/` | `make_flowchart.py` | Regenerates the flow diagram from `selection_records.csv` (requires Graphviz). |
 | `quality_assessment/` | `quality_assessment_scores.csv` | Ratings of the 54 included studies on criteria QA1–QA6, total score and the justification of every rating below 1. |
 | `data_extraction/` | `data_extraction.csv` | Data extracted from the 54 included studies (search round, venue and venue field, countries, technique, instance size, approach type, approximation gap, objectives, metrics, application area, QA score). |
